@@ -16,6 +16,10 @@
 
 BinLink is an interactive, mobile-friendly prototype connecting public litter bins, residents and council waste management teams. It combines QR-code reporting with a proposed retrofit solar-powered sensor system and a council management dashboard.
 
+| Council dashboard | Public reporting |
+| --- | --- |
+| ![Council dashboard](https://jacobport.pages.dev/assets/work/binlink-council-overview.webp) | ![Public reporting](https://jacobport.pages.dev/assets/work/binlink-public-reporting.webp) |
+
 ## Product overview
 
 | BinLink Report | BinLink Sensor | BinLink Dashboard |
@@ -108,3 +112,7 @@ All operational data is fictional. Reports and changes are stored locally in the
 [Visit website](https://binlink.pages.dev)
 
 </div>
+
+## Licence
+
+No repository-wide licence has been granted. Public source does not grant general permission to reuse or redistribute this project.
